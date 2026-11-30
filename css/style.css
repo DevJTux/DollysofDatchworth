@@ -179,6 +179,7 @@ p + p { margin-top: var(--space-4); }
   text-transform: uppercase;
   color: var(--color-tan-text);
 }
+.eyebrow-lg { font-size: var(--text-md); }
 
 .script-accent {
   font-family: var(--font-script);
@@ -698,6 +699,28 @@ p + p { margin-top: var(--space-4); }
   padding: var(--space-5);
 }
 .menu-photo-frame--flat:hover { transform: none; }
+
+/* Dog friendly note (home page, Why Dolly's section) */
+.dog-note {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  max-width: 640px;
+  margin: var(--space-7) auto 0;
+  padding: var(--space-4);
+  background: var(--color-cream-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.dog-note img {
+  width: clamp(88px, 22vw, 132px);
+  aspect-ratio: 3 / 4;
+  height: auto;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+.dog-note .lead { font-size: var(--text-sm); margin-top: var(--space-1); }
 
 /* Drinks price list */
 .drinks-grid {
